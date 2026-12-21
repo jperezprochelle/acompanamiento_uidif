@@ -1,0 +1,37 @@
+especificacion,resultado,cohorte,valida,motivo,n_celdas
+inicio_notyet,nota,2023,TRUE,estimable,5
+inicio_notyet,nota,2024,TRUE,estimable,5
+inicio_notyet,nota,2025,FALSE,"ATT(g,t) faltante",1
+inicio_notyet,nota,2025,TRUE,estimable,4
+inicio_notyet,nota,2026,FALSE,"ATT(g,t) faltante",3
+inicio_notyet,nota,2026,TRUE,estimable,2
+inicio_notyet,aprobacion,2023,TRUE,estimable,5
+inicio_notyet,aprobacion,2024,TRUE,estimable,5
+inicio_notyet,aprobacion,2025,FALSE,"ATT(g,t) faltante",1
+inicio_notyet,aprobacion,2025,TRUE,estimable,4
+inicio_notyet,aprobacion,2026,FALSE,"ATT(g,t) faltante",3
+inicio_notyet,aprobacion,2026,TRUE,estimable,2
+inicio_never,nota,2023,TRUE,estimable,5
+inicio_never,nota,2024,TRUE,estimable,5
+inicio_never,nota,2025,FALSE,"ATT(g,t) faltante",1
+inicio_never,nota,2025,TRUE,estimable,4
+inicio_never,nota,2026,FALSE,"ATT(g,t) faltante",3
+inicio_never,nota,2026,TRUE,estimable,2
+inicio_never,aprobacion,2023,TRUE,estimable,5
+inicio_never,aprobacion,2024,TRUE,estimable,5
+inicio_never,aprobacion,2025,FALSE,"ATT(g,t) faltante",1
+inicio_never,aprobacion,2025,TRUE,estimable,4
+inicio_never,aprobacion,2026,FALSE,"ATT(g,t) faltante",3
+inicio_never,aprobacion,2026,TRUE,estimable,2
+inicio_solo_postulantes,nota,2023,FALSE,"ATT(g,t) faltante",1
+inicio_solo_postulantes,nota,2023,TRUE,estimable,3
+inicio_solo_postulantes,nota,2024,FALSE,"ATT(g,t) faltante",1
+inicio_solo_postulantes,nota,2024,TRUE,estimable,3
+inicio_solo_postulantes,nota,2025,FALSE,"ATT(g,t) faltante",2
+inicio_solo_postulantes,nota,2025,TRUE,estimable,2
+inicio_solo_postulantes,aprobacion,2023,FALSE,"ATT(g,t) faltante",1
+inicio_solo_postulantes,aprobacion,2023,TRUE,estimable,3
+inicio_solo_postulantes,aprobacion,2024,FALSE,"ATT(g,t) faltante",1
+inicio_solo_postulantes,aprobacion,2024,TRUE,estimable,3
+inicio_solo_postulantes,aprobacion,2025,FALSE,"ATT(g,t) faltante",2
+inicio_solo_postulantes,aprobacion,2025,TRUE,estimable,2

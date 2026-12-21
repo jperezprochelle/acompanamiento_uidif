@@ -1,0 +1,5 @@
+resultado,corte,cohortes_tratadas,tratados_con_pre_y_post_hasta_corte,nunca_iniciados_con_datos_hasta_corte,tratados_excluidos_sin_pre_post_hasta_corte,observaciones,criterio
+nota,2025,2023-2025,58,2462,22,5967,"Mismos IDs seleccionados hasta 2025, mismos grupos de inicio en ambos cortes"
+nota,2026,2023-2025,58,2462,22,6773,"Mismos IDs seleccionados hasta 2025, mismos grupos de inicio en ambos cortes"
+aprobacion,2025,2023-2025,58,2462,22,5967,"Mismos IDs seleccionados hasta 2025, mismos grupos de inicio en ambos cortes"
+aprobacion,2026,2023-2025,58,2462,22,6773,"Mismos IDs seleccionados hasta 2025, mismos grupos de inicio en ambos cortes"

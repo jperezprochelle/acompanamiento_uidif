@@ -1,0 +1,9 @@
+estrategia,materia,att,ee,fuente
+1_diferencia_simple,lectura,-0.128,0.144,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+1_diferencia_simple,matematicas,0.089,0.158,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+2_did,lectura,0.616,0.23,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+2_did,matematicas,0.46,0.203,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+4_rezago_extendido,lectura,0.315,0.13,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+4_rezago_extendido,matematicas,0.26,0.146,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+5_matching_cuartiles,lectura,0.399,0.157,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"
+5_matching_cuartiles,matematicas,0.25,0.158,"Angrist y Lavy (2001) JOLE 19(2): Tabla 5 (DiD), Tabla 6 (diferencia simple y regresión), Tabla 8 (matching)"

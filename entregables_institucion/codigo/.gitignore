@@ -1,0 +1,12 @@
+# No versionar bases reales, bases intermedias ni resultados generados.
+datos/originales/*
+!datos/originales/LEEME.md
+datos/procesados/*
+salidas/*
+validacion/salidas/
+validacion/procesados/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+*.Rout

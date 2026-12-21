@@ -1,0 +1,13 @@
+estrategia,fuente,att,ee
+Diferencia simple,Diplomado: nota,-0.038974127338963896,0.1027014763906857
+DiD,Diplomado: nota,0.06560314575369809,0.05802017939822562
+Regresión con rezago,Diplomado: nota,0.0418486180137283,0.05179664615463895
+Emparejamiento por cuartiles,Diplomado: nota,0.0638099232421381,0.06668594996620324
+Diferencia simple,A&L: lectura,-0.128,0.144
+Diferencia simple,A&L: matemáticas,0.089,0.158
+DiD,A&L: lectura,0.616,0.23
+DiD,A&L: matemáticas,0.46,0.203
+Regresión con rezago,A&L: lectura,0.315,0.13
+Regresión con rezago,A&L: matemáticas,0.26,0.146
+Emparejamiento por cuartiles,A&L: lectura,0.399,0.157
+Emparejamiento por cuartiles,A&L: matemáticas,0.25,0.158

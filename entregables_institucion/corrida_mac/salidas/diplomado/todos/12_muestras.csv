@@ -1,0 +1,5 @@
+escenario,resultado,corte,tratados,controles_sin_inicio,cohorte_sensibilidad,docentes_cohorte_sensibilidad_incluidos,tratados_excluidos_sin_pre_post,observaciones,bootstrap_iter,semilla
+todas_cohortes,nota,2026,76,2694,2025,10,27,7064,999,20261119
+sin_cohorte_2025,nota,2026,66,2694,2025,0,24,7018,999,20261119
+todas_cohortes,aprobacion,2026,76,2694,2025,10,27,7064,999,20261119
+sin_cohorte_2025,aprobacion,2026,66,2694,2025,0,24,7018,999,20261119

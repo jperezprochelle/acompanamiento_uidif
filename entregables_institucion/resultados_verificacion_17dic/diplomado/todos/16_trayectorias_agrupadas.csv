@@ -1,0 +1,17 @@
+evento,nota,aprobacion,docentes,grupo,n_tratados
+-4,5.256251207266446,0.8996964470772225,8,Tratados (todas las cohortes),8
+-3,5.08720624899594,0.8660953809335487,21,Tratados (todas las cohortes),21
+-2,4.999488155196707,0.8605856787571743,54,Tratados (todas las cohortes),54
+-1,5.0877424464698455,0.8756742356542395,74,Tratados (todas las cohortes),74
+0,5.109499087098043,0.8852288870164366,76,Tratados (todas las cohortes),76
+1,5.10255124724104,0.8696040348568629,49,Tratados (todas las cohortes),49
+2,5.399604743592895,0.9123314773435642,36,Tratados (todas las cohortes),36
+3,5.182204489524725,0.8824421955220517,22,Tratados (todas las cohortes),22
+-4,5.227363601380091,0.8898009981985285,1090,"Nunca iniciados, mismos años calendario",8
+-3,5.228484352201197,0.8915974598111758,1109,"Nunca iniciados, mismos años calendario",21
+-2,5.265286894591322,0.8961093094960404,1116,"Nunca iniciados, mismos años calendario",54
+-1,5.267676570727688,0.8945651392053322,1144,"Nunca iniciados, mismos años calendario",74
+0,5.3790130505155105,0.9085286480580915,1130,"Nunca iniciados, mismos años calendario",76
+1,5.388254517447853,0.9082606005232648,1164,"Nunca iniciados, mismos años calendario",49
+2,5.541300997233789,0.923295023313063,1146,"Nunca iniciados, mismos años calendario",36
+3,5.641950833497211,0.929870996428427,999,"Nunca iniciados, mismos años calendario",22

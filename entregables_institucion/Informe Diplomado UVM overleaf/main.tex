@@ -1,0 +1,83 @@
+\documentclass[11pt,letterpaper]{article}
+
+% ---------------------------------------------------------------
+% Codificación, idioma y tipografía
+% ---------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noshorthands]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\DeclareUnicodeCharacter{2212}{\textminus}
+\usepackage{textcomp}
+
+% ---------------------------------------------------------------
+% Página y formato
+% ---------------------------------------------------------------
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Evaluación del Diplomado en Docencia para la Educación Superior}
+\fancyhead[R]{\small Universidad Viña del Mar}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{14pt}
+
+% ---------------------------------------------------------------
+% Tablas, figuras y enlaces
+% ---------------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\captionsetup[table]{position=top,skip=6pt}
+\captionsetup[figure]{position=bottom,skip=6pt}
+\renewcommand{\figurename}{Gráfico}
+\renewcommand{\listfigurename}{Índice de gráficos}
+\usepackage{enumitem}
+\setlist{itemsep=0.2em,topsep=0.3em}
+\usepackage{xcolor}
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{2em}
+\setlength{\cftsubsecnumwidth}{3.2em}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\urlstyle{tt}
+
+\begin{document}
+
+% ---------------------------------------------------------------
+% Portada
+% ---------------------------------------------------------------
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\LARGE\bfseries Evaluación del Diplomado en Docencia\\[0.3em] para la Educación Superior\par}
+\vspace{1.2cm}
+{\Large Informe para la Universidad Viña del Mar\par}
+\vspace{2.5cm}
+{\large Gabriela Repetto\\[0.3em] Josefina Pérez\par}
+\vfill
+{\large 20 de diciembre de 2026\par}
+\vspace*{1cm}
+\end{titlepage}
+
+\pagenumbering{roman}
+\begingroup
+\setstretch{1.0}
+\tableofcontents
+\endgroup
+\clearpage
+\pagenumbering{arabic}
+
+\input{secciones/cuerpo}
+
+\end{document}

@@ -1,0 +1,9 @@
+corte,resultado,etapa,estado,detalle
+2026,nota,simple_desde_inicio,OK,
+2026,nota,dinamico_desde_anio_siguiente,OK,
+2026,aprobacion,simple_desde_inicio,OK,
+2026,aprobacion,dinamico_desde_anio_siguiente,OK,
+2025,nota,simple_desde_inicio,OK,
+2025,nota,dinamico_desde_anio_siguiente,OK,
+2025,aprobacion,simple_desde_inicio,OK,
+2025,aprobacion,dinamico_desde_anio_siguiente,OK,

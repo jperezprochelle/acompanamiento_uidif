@@ -1,0 +1,7 @@
+especificacion,resultado,estado,detalle,tratados,controles_nunca,celdas_validas,celdas_faltantes
+inicio_notyet,nota,ATT_ESTIMADO,"aggte(simple,na.rm=TRUE); verificar celdas excluidas",40,1351,16,4
+inicio_notyet,aprobacion,ATT_ESTIMADO,"aggte(simple,na.rm=TRUE); verificar celdas excluidas",40,1351,16,4
+inicio_never,nota,ATT_ESTIMADO,"aggte(simple,na.rm=TRUE); verificar celdas excluidas",40,1351,16,4
+inicio_never,aprobacion,ATT_ESTIMADO,"aggte(simple,na.rm=TRUE); verificar celdas excluidas",40,1351,16,4
+inicio_solo_postulantes,nota,ATT_ESTIMADO,"aggte(simple,na.rm=TRUE); verificar celdas excluidas",40,0,8,4
+inicio_solo_postulantes,aprobacion,ATT_ESTIMADO,"aggte(simple,na.rm=TRUE); verificar celdas excluidas",40,0,8,4

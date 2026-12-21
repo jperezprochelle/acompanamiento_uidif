@@ -1,0 +1,5 @@
+escenario,resultado,estadistico_wald,p_wald_pre,alpha,rechaza_pre,celdas_pre_estimables,celdas_pre_faltantes,interpretacion
+todas_cohortes,nota,11.65106107256178,0.07022,0.07,FALSE,6,4,No se rechaza; esto NO prueba tendencias paralelas
+sin_cohorte_2025,nota,11.581991068784589,0.02075,0.07,TRUE,4,3,Se rechaza la hipotesis conjunta de ATT pre = 0
+todas_cohortes,aprobacion,7.673350400071985,0.26302,0.07,FALSE,6,4,No se rechaza; esto NO prueba tendencias paralelas
+sin_cohorte_2025,aprobacion,6.595901225041305,0.15885,0.07,FALSE,4,3,No se rechaza; esto NO prueba tendencias paralelas

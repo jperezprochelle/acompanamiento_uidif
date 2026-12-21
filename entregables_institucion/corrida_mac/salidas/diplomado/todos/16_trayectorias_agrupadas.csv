@@ -1,0 +1,22 @@
+evento,nota,aprobacion,docentes,grupo,controles,n_tratados
+-3,5.08720624899594,0.8660953809335487,21,Tratados (todas las cohortes),,21
+-2,4.999488155196707,0.8605856787571743,54,Tratados (todas las cohortes),,54
+-1,5.0877424464698455,0.8756742356542395,74,Tratados (todas las cohortes),,74
+0,5.109499087098043,0.8852288870164365,76,Tratados (todas las cohortes),,76
+1,5.10255124724104,0.8696040348568629,49,Tratados (todas las cohortes),,49
+2,5.399604743592895,0.9123314773435642,36,Tratados (todas las cohortes),,36
+3,5.182204489524725,0.8824421955220517,22,Tratados (todas las cohortes),,22
+-3,5.214715619831277,0.8886475513423422,315,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,21
+-2,5.227032449281738,0.8916018408881816,290,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,54
+-1,5.172356008327966,0.8826237713524502,294,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,74
+0,5.216154126556516,0.889133250112665,294,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,76
+1,5.204375683800902,0.887903905222746,257,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,49
+2,5.304264638844503,0.9037780419431672,249,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,36
+3,5.377368451519118,0.9077964057623723,249,"Nunca iniciados presentes en toda la ventana, mismos años calendario",balanceados,22
+-3,5.228484352201197,0.8915974598111758,1109,"Nunca iniciados, mismos años calendario (todos)",todos,21
+-2,5.265286894591322,0.8961093094960404,1116,"Nunca iniciados, mismos años calendario (todos)",todos,54
+-1,5.267676570727688,0.8945651392053322,1144,"Nunca iniciados, mismos años calendario (todos)",todos,74
+0,5.3790130505155105,0.9085286480580915,1130,"Nunca iniciados, mismos años calendario (todos)",todos,76
+1,5.388254517447853,0.9082606005232648,1164,"Nunca iniciados, mismos años calendario (todos)",todos,49
+2,5.541300997233789,0.923295023313063,1146,"Nunca iniciados, mismos años calendario (todos)",todos,36
+3,5.641950833497211,0.929870996428427,999,"Nunca iniciados, mismos años calendario (todos)",todos,22

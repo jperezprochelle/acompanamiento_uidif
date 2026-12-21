@@ -1,0 +1,21 @@
+bloque,escenario,resultado,cohorte,p_wald_pre,alpha,rechaza_pre,celdas_pre_validas,celdas_pre_faltantes,nota
+relativos,hasta_2025,nota,,0.05465,0.07,TRUE,5,1,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025,aprobacion,,0.26579,0.07,FALSE,5,1,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025,nota_rel,,0.03794,0.07,TRUE,5,1,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025,aprob_rel,,0.25243,0.07,FALSE,5,1,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026,nota,,0.07022,0.07,FALSE,6,4,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026,aprobacion,,0.26302,0.07,FALSE,6,4,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026,nota_rel,,0.10616,0.07,FALSE,6,4,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026,aprob_rel,,0.2822,0.07,FALSE,6,4,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025_regla_todos,nota,,0.12713,0.07,FALSE,6,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025_regla_todos,aprobacion,,0.00716,0.07,TRUE,6,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025_regla_todos,nota_rel,,0,0.07,TRUE,6,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2025_regla_todos,aprob_rel,,0,0.07,TRUE,6,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026_regla_todos,nota,,8e-5,0.07,TRUE,10,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026_regla_todos,aprobacion,,8e-4,0.07,TRUE,10,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026_regla_todos,nota_rel,,0,0.07,TRUE,10,0,Wald conjunta; no rechazo NO implica validar paralelismo
+relativos,hasta_2026_regla_todos,aprob_rel,,0,0.07,TRUE,10,0,Wald conjunta; no rechazo NO implica validar paralelismo
+pre_cohorte,cohorte_2023_vs_nunca,nota,2023,0.54526,0.07,FALSE,1,0,Una sola cohorte frente a nunca iniciados; distinta poblacion de controles de 12
+pre_cohorte,cohorte_2023_vs_nunca,aprobacion,2023,0.82875,0.07,FALSE,1,0,Una sola cohorte frente a nunca iniciados; distinta poblacion de controles de 12
+pre_cohorte,cohorte_2024_vs_nunca,nota,2024,0.09606,0.07,FALSE,2,0,Una sola cohorte frente a nunca iniciados; distinta poblacion de controles de 12
+pre_cohorte,cohorte_2024_vs_nunca,aprobacion,2024,0.09287,0.07,FALSE,2,0,Una sola cohorte frente a nunca iniciados; distinta poblacion de controles de 12

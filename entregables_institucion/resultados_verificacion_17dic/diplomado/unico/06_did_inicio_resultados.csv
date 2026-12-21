@@ -1,0 +1,7 @@
+especificacion,resultado,att,ee,ic93_inf,ic93_sup,alpha,confianza,significativo_alpha07,docentes_tratados,docentes_nunca,observaciones,celdas_validas,celdas_faltantes,tipo
+inicio_notyet,nota,-0.10336797415547412,0.07775608079773025,-0.24425504683984606,0.0375190985288978,0.07,0.9299999999999999,FALSE,40,1351,3705,16,4,ATT promedio posinicio; celdas no estimables omitidas
+inicio_notyet,aprobacion,-0.02130522871170377,0.01646222503021503,-0.05113330994449777,0.008522852521090227,0.07,0.9299999999999999,FALSE,40,1351,3705,16,4,ATT promedio posinicio; celdas no estimables omitidas
+inicio_never,nota,-0.1033708858862557,0.07720589688172404,-0.2432610744611291,0.036519302688617694,0.07,0.9299999999999999,FALSE,40,1351,3705,16,4,ATT promedio posinicio; celdas no estimables omitidas
+inicio_never,aprobacion,-0.021173646525470977,0.016522454246222108,-0.05111085771757177,0.008763564666629815,0.07,0.9299999999999999,FALSE,40,1351,3705,16,4,ATT promedio posinicio; celdas no estimables omitidas
+inicio_solo_postulantes,nota,-0.11441520925330417,0.27106847177564475,-0.6055670663645447,0.3767366478579363,0.07,0.9299999999999999,FALSE,40,0,168,8,4,ATT promedio posinicio; celdas no estimables omitidas
+inicio_solo_postulantes,aprobacion,-0.04906158698260586,0.07426623047985484,-0.1836253626290123,0.08550218866380059,0.07,0.9299999999999999,FALSE,40,0,168,8,4,ATT promedio posinicio; celdas no estimables omitidas

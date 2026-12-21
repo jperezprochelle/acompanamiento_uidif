@@ -1,0 +1,3 @@
+resultado,escenario,alpha,bootstrap_iter,semilla,att_run1,att_run2,ee_run1,ee_run2,dif_att,dif_ee,reproducible,nota
+nota,todas_cohortes,0.07,999,20261119,-0.10336797415545498,-0.10336797415545498,0.07948460748659873,0.07948460748659873,0,0,TRUE,Repite 12 con seed fija; no garantiza igualdad con 06/10 si usaron distinta muestra o bootstrap
+aprobacion,todas_cohortes,0.07,999,20261119,-0.021305228711702283,-0.021305228711702283,0.015575065760760828,0.015575065760760828,0,0,TRUE,Repite 12 con seed fija; no garantiza igualdad con 06/10 si usaron distinta muestra o bootstrap

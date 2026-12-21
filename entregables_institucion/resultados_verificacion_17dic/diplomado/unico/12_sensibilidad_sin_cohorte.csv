@@ -1,0 +1,5 @@
+escenario,resultado,estimando,att,ee,ic93_inf,ic93_sup,p_normal_aprox,significativo_alpha07,tratados,controles_sin_inicio,observaciones,celdas_validas,celdas_faltantes,alpha,nota
+todas_cohortes,nota,ATT simple desde inicio,-0.10336797415547412,0.07775608079773025,-0.24425504683984606,0.0375190985288978,0.1837201075234662,FALSE,40,1351,3705,16,4,0.07,IC normal puntual; no corrige multiplicidad ni sesgo por seleccion
+sin_cohorte_2025,nota,ATT simple desde inicio,-0.09937915692808456,0.07701581895470155,-0.23892494127829322,0.04016662742212408,0.1969210757438027,FALSE,33,1351,3679,12,3,0.07,IC normal puntual; no corrige multiplicidad ni sesgo por seleccion
+todas_cohortes,aprobacion,ATT simple desde inicio,-0.02130522871170377,0.01646222503021503,-0.05113330994449777,0.008522852521090227,0.1956001839535732,FALSE,40,1351,3705,16,4,0.07,IC normal puntual; no corrige multiplicidad ni sesgo por seleccion
+sin_cohorte_2025,aprobacion,ATT simple desde inicio,-0.018380732652819518,0.01790635008110834,-0.050825439478405315,0.01406397417276628,0.3046595340769145,FALSE,33,1351,3679,12,3,0.07,IC normal puntual; no corrige multiplicidad ni sesgo por seleccion

@@ -1,0 +1,9 @@
+escenario,resultado,etapa,estado,detalle
+todas_cohortes,nota,aggte_simple,OK,
+todas_cohortes,nota,aggte_dynamic,OK_BANDA_SIMULTANEA,
+sin_cohorte_2025,nota,aggte_simple,OK,
+sin_cohorte_2025,nota,aggte_dynamic,OK_BANDA_SIMULTANEA,
+todas_cohortes,aprobacion,aggte_simple,OK,
+todas_cohortes,aprobacion,aggte_dynamic,OK_BANDA_SIMULTANEA,
+sin_cohorte_2025,aprobacion,aggte_simple,OK,
+sin_cohorte_2025,aprobacion,aggte_dynamic,OK_BANDA_SIMULTANEA,

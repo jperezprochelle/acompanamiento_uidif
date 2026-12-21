@@ -1,0 +1,365 @@
+\section{Resumen ejecutivo}\label{sec:1}
+
+Este informe presenta la evaluación del efecto de iniciar el Diplomado en Docencia para la Educación Superior sobre la nota promedio y la tasa de aprobación de los cursos que dictan los docentes que lo inician. El análisis utiliza los registros administrativos de la Universidad Viña del Mar entre 2021 y 2026 y un nivel de significancia de 7~\%, definido por la institución.
+
+Los resultados no muestran un efecto estadísticamente distinguible de cero. En la estimación principal, iniciar el diplomado se asocia a una variación de −0,10 puntos en la nota promedio, con un intervalo de confianza de 93~\% entre −0,25 y 0,04, y de −2,1 puntos porcentuales en la tasa de aprobación, con un intervalo entre −5,0 y 0,7. Las estimaciones son prácticamente iguales cuando las secciones compartidas por varios docentes se reparten por igual entre ellos, criterio propuesto por la institución. Cuando la nota se mide en relación con el promedio del programa y período del estudiante, el efecto estimado es de +0,02 puntos.
+
+La ausencia de significancia no equivale a demostrar que el diplomado carece de efecto. El diseño permite descartar mejoras de 0,2 puntos de nota o de 4 puntos porcentuales de aprobación, pero no efectos de menor magnitud.
+
+La interpretación de estos resultados presenta tres limitaciones principales. En primer lugar, la nota la asigna el mismo docente que participa en el diplomado, y como el programa aborda la evaluación, la nota no permite distinguir entre cambios en el aprendizaje y cambios en los criterios de calificación. En segundo lugar, con el reparto por igual los docentes tratados ya evolucionaban de forma distinta a los controles antes de iniciar, lo que resta credibilidad a esa regla. En tercer lugar, la prueba de sensibilidad con otra formación de la trayectoria aún no se ha realizado.
+
+Para fortalecer la evaluación de las próximas versiones, se recomienda que la institución registre por docente y versión las fechas de postulación, inicio, abandono, reingreso y certificación, que identifique al docente responsable de la nota en las secciones compartidas y que vincule a cada sección un resultado que no dependa del docente, como la encuesta de evaluación docente o una evaluación común entre secciones.
+
+\section{Propósito y encuadre metodológico}\label{sec:2}
+
+El objetivo de este trabajo es entregar a la Universidad Viña del Mar un procedimiento replicable para medir el efecto de una formación docente sobre los cursos de quienes la inician, aplicado en primer lugar al diplomado. El trabajo responde a la necesidad planteada por la coordinación de la trayectoria formativa de conocer cómo inciden las formaciones en la experiencia de aprendizaje de los estudiantes, mediante una herramienta que pueda aplicarse también a la nueva trayectoria de 2027.
+
+El procedimiento constituye el componente cuantitativo de un enfoque mixto. Mide cambios en la nota y en la aprobación de los cursos, pero no observa la práctica docente en el aula ni la experiencia del estudiante en un sentido amplio, aspectos que requieren evidencia cualitativa complementaria.
+
+El trabajo se enmarca en la metodología de Ciencia del Diseño adoptada por la unidad (Wieringa, 2014), en la que el procedimiento corresponde al artefacto que se diseña y evalúa. La Tabla~\ref{tab:1} resume cómo se abordó cada uno de los pasos P3 a P7 de ese marco.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Pasos del marco metodológico abordados en este trabajo}
+\label{tab:1}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.555\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.994\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=1.451\hsize}X}
+\toprule
+\textbf{Paso} & \textbf{Requerimiento del marco} & \textbf{Trabajo realizado} \\
+\midrule
+P3. Diseño del artefacto inicial & Una versión operativa con sus componentes, su lógica y los indicadores que busca modificar & Construcción de un panel de docente y año a partir de las bases institucionales, definición del tratamiento como el inicio del diplomado, selección de la nota y la aprobación como resultados y uso de diferencias en diferencias con inicio escalonado como estimador principal \\
+P4. Planificación del piloto & Delimitación del contexto, criterios de evaluación y fuentes de información, con autorización del custodio de los datos & Análisis del diplomado entre 2021 y 2026 con datos administrativos anonimizados, nivel de significancia de 7~\% y carta de autorización y acuerdo de confidencialidad firmados \\
+P5. Implementación del piloto & Aplicación del artefacto en un contexto acotado & Análisis completo con las bases de la institución, presentado en la sección~\ref{sec:5} \\
+P6. Evaluación y generación de evidencia & Comparación con alternativas mediante la prueba de trade-off y exploración de otros contextos mediante la prueba de sensibilidad & Prueba de trade-off realizada, presentada en la sección~\ref{sec:6}. Prueba de sensibilidad pendiente, descrita en la sección~\ref{sec:7} \\
+P7. Ajuste y rediseño & Corrección de las debilidades identificadas en las pruebas & Tratamiento definido por el inicio y no por la certificación, nota relativa al programa, dos reglas de atribución, grupo de control balanceado en las trayectorias y generalización del código a otras formaciones \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Con este trabajo, el artefacto alcanza el nivel de madurez N3, correspondiente a un artefacto piloteado. Alcanzar el nivel N4, propio de un artefacto validado, requiere evidencia en más de un contexto, que es precisamente lo que aportará la prueba de sensibilidad.
+
+\section{Datos y definiciones}\label{sec:3}
+
+El análisis utiliza cuatro bases administrativas de la institución, que se vinculan mediante el RUT anonimizado del docente y mediante el período y el NRC de cada sección (Tabla~\ref{tab:2}). La información de rendimiento de 2026 llega hasta el período 202615, por lo que ese año se encuentra incompleto.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Bases de datos utilizadas}
+\label{tab:2}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.794\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=1.089\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=1.065\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=1.112\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.940\hsize}X}
+\toprule
+\textbf{Base} & \textbf{Unidad de registro} & \textbf{Cobertura} & \textbf{Registros} & \textbf{Uso en el análisis} \\
+\midrule
+Rendimiento estudiantil & Matrícula de un estudiante en una sección & 2021 a 2026, año final incompleto & 467.100 & Nota final y aprobación \\
+Carga docente & Docente asignado a un componente de una sección & 2021 a 2026 & 55.485 & Vinculación de docentes y secciones \\
+Postulantes al diplomado & Postulación de un docente a una versión & Versiones de 2023 a 2026 y una versión futura & 113 & Fecha de inicio \\
+Perfeccionamiento docente & Formación aprobada por un docente & Hasta 2026 & 2.353, de los cuales 47 corresponden al diplomado & Certificación y otras formaciones \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+De los 467.100 registros de rendimiento se eliminaron 33.974 que repetían en la hoja de 2026 los períodos 202520 y 202525. Se excluyeron además 9.363 matrículas con NRC vacío o con código SG, que no tienen docente asignado en la base de carga, corresponden casi en su totalidad a asignaturas de formación general, como Liderazgo e Inglés, y presentan una aprobación de 100~\%. También se excluyeron 356 notas pendientes y 8 matrículas de posgrado. La muestra final contiene 423.399 matrículas, de las cuales el 97,8~\% se vincula con su sección en la base de carga.
+
+Las notas se agregan primero por sección y luego en un panel de docente y año, ponderando cada sección por su número de estudiantes. Solo se consideran secciones activas, con al menos 5 estudiantes, con nota registrada y con la misma asignatura en las bases de carga y de rendimiento.
+
+El tratamiento se define como el inicio del diplomado, es decir, la primera postulación a una versión que efectivamente comenzó, aun cuando el docente la haya abandonado posteriormente. La versión que certificó en 2023 no figura en la base de postulantes, por lo que a sus participantes se les asignó la fecha de inicio informada por la coordinación, el 22 de mayo de 2023. Se obtienen así cuatro cohortes de inicio, de 2023 a 2026, que suman 103 docentes con al menos una sección en el panel. Se evalúa el efecto de iniciar y no el de certificarse porque completar el programa depende de la motivación y del tiempo disponible del docente, factores que también influyen en sus cursos y que sesgarían la comparación.
+
+Los resultados analizados son la nota final promedio, en escala de 1 a 7, y la tasa de aprobación de las secciones de cada docente en el año. Ambos se calculan también en forma relativa al programa, restando a cada estudiante el promedio de los demás estudiantes de su programa y período, sin considerar su propia sección. Esta medida corrige el hecho de que los programas trimestrales asignan notas más altas que los semestrales, con promedios de 5,79 y 5,03, respectivamente.
+
+Todas las pruebas utilizan un nivel de significancia de 7~\%, por lo que los intervalos de confianza reportados son de 93~\%. Los errores estándar se obtienen mediante un bootstrap de 999 réplicas agrupado por docente.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figuras/F1_trayectorias_por_cohorte.pdf}
+\caption{Nota promedio y tasa de aprobación por año, según cohorte de inicio}
+\label{fig:1}
+\end{figure}
+
+El Gráfico~\ref{fig:1} presenta la evolución anual de la nota promedio y de la tasa de aprobación de los docentes de cada cohorte de inicio y de los docentes que nunca iniciaron el diplomado, con la regla de un docente. Todos los grupos registran una caída en 2022 y un aumento sostenido de la nota a partir de ese año. En consecuencia, una comparación simple antes y después del inicio atribuiría al diplomado un alza que también experimentaron los docentes que no lo cursaron. Asimismo, en los años previos a su inicio las cohortes 2024, 2025 y 2026 presentan en general notas inferiores a las de quienes nunca iniciaron, lo que indica que ambos grupos no son comparables en nivel y justifica un método que compare cambios en lugar de niveles.
+
+\section{Atribución de las secciones con varios docentes}\label{sec:4}
+
+Cerca de la mitad de las asignaciones de docentes a secciones corresponden a secciones con más de un docente, mientras que cada estudiante recibe una única nota final por sección. Como los datos no identifican al docente que asignó esa nota, es necesario definir una regla para atribuir el resultado de estas secciones. Este informe presenta los resultados con dos reglas, cuyas características se resumen en la Tabla~\ref{tab:3}.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Reglas de atribución de las secciones con varios docentes}
+\label{tab:3}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.861\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.882\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=1.257\hsize}X}
+\toprule
+\textbf{Característica} & \textbf{Solo secciones con un docente} & \textbf{Reparto por igual entre docentes} \\
+\midrule
+Criterio & Considera únicamente las secciones dictadas por un solo docente & Distribuye cada sección compartida en partes iguales entre sus docentes, según lo indicado por la institución el 23 de noviembre \\
+Docentes tratados con información antes y después del inicio & 40 & 76 \\
+Docentes que nunca iniciaron & 1.351 & 2.694 \\
+Observaciones de docente y año & 3.705 & 7.064 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El reparto por igual casi duplica el número de docentes analizados, pero tiende a acercar el efecto estimado a cero por dos vías. Cuando un docente tratado comparte una sección con otro que no cursó el diplomado, el resultado de la sección combina el desempeño de ambos y solo una parte refleja al docente tratado. A su vez, el docente de control que comparte la sección recibe parte del efecto del tratado, de modo que su resultado se mueve en la misma dirección y la diferencia entre ambos grupos se reduce.
+
+En los datos analizados esta atenuación es pequeña. El efecto sobre la nota es idéntico con ambas reglas, de −0,103 puntos, y el efecto sobre la aprobación pasa de −2,1 a −1,0 puntos porcentuales. La diferencia relevante se encuentra en los años previos al inicio. Con el reparto por igual, los docentes tratados ya evolucionaban de manera distinta a los controles, y la prueba de tendencias previas rechaza la igualdad en las cuatro medidas analizadas, con valores p inferiores a 0,001. Con la regla de un docente, en cambio, la prueba no rechaza la igualdad en ninguna de ellas.
+
+Por esta razón, la regla de un docente se adopta como estimación principal y el reparto por igual como prueba de robustez. Registrar qué docente califica en cada sección compartida permitiría resolver esta disyuntiva, como se propone en la sección~\ref{sec:9}.
+
+\section{Resultados}\label{sec:5}
+
+\subsection{Evolución de los docentes tratados y del grupo de control}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figuras/F1_trayectorias_agrupadas.pdf}
+\caption{Nota promedio y tasa de aprobación de los docentes tratados y de un grupo de control balanceado, por año desde el inicio}
+\label{fig:2}
+\end{figure}
+
+El Gráfico~\ref{fig:2} compara la evolución de los docentes que iniciaron el diplomado con la de docentes que nunca lo iniciaron y que dictaron clases en todos los años de la ventana comprendida entre tres años antes y tres años después de cada inicio, observados en los mismos años calendario. Esta restricción evita que los cambios en la composición del grupo de control se confundan con cambios en su desempeño. Los docentes tratados parten con una nota de 5,10 tres años antes del inicio y alcanzan 5,19 el año previo, mientras que los controles se mantienen entre 5,28 y 5,33. En la aprobación se observa un patrón similar, ya que los tratados pasan de 85,7~\% a 89,2~\% antes del inicio y los controles permanecen cerca de 89~\%. Después del inicio ambos grupos aumentan su nota, y la brecha final se explica principalmente por el alza de los controles en los años 2 y 3.
+
+Este gráfico tiene carácter descriptivo. El grupo de control corresponde a docentes con permanencia continua en la institución, cuyo nivel de notas es superior al del conjunto de controles, y el número de docentes tratados observados varía entre 10 y 38 según el año, por lo que la línea de los tratados también cambia de composición.
+
+\subsection{Efecto promedio}
+
+Ninguna de las estimaciones del efecto promedio es estadísticamente distinta de cero, con ninguna de las dos reglas de atribución (Tabla~\ref{tab:4}). El efecto corresponde al promedio, en los años posteriores al inicio, de la diferencia entre la evolución de los docentes tratados y la de los docentes que aún no inician, estimado con el método de Callaway y Sant’Anna (2021). La prueba de tendencias previas evalúa si ambos grupos evolucionaban de forma similar antes del inicio. Un valor p inferior a 0,07 indica que no lo hacían, en cuyo caso el efecto estimado podría reflejar esa diferencia previa y no el efecto del diplomado.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Efecto estimado de iniciar el diplomado, según resultado y regla de atribución}
+\label{tab:4}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}}X>{\raggedright\arraybackslash\hspace{0pt}}p{3.1cm}>{\raggedright\arraybackslash\hspace{0pt}}p{2.2cm}>{\raggedright\arraybackslash\hspace{0pt}}p{2.2cm}>{\raggedright\arraybackslash\hspace{0pt}}p{2.7cm}}
+\toprule
+\textbf{Resultado} & \textbf{Regla de atribución} & \textbf{Efecto} & \textbf{Intervalo de confianza de 93~\%} & \textbf{Valor p de la prueba de tendencias previas} \\
+\midrule
+Nota, en puntos de la escala de 1 a 7 & Un docente & −0,10 & −0,25 a 0,04 & 0,070 \\
+Nota, en puntos de la escala de 1 a 7 & Reparto por igual & −0,10 & −0,23 a 0,02 & menor que 0,001 \\
+Aprobación, en puntos porcentuales & Un docente & −2,1 & −5,0 a 0,7 & 0,263 \\
+Aprobación, en puntos porcentuales & Reparto por igual & −1,0 & −3,4 a 1,5 & 0,001 \\
+Nota relativa al programa, en puntos & Un docente & 0,02 & −0,11 a 0,15 & 0,106 \\
+Nota relativa al programa, en puntos & Reparto por igual & 0,03 & −0,08 a 0,14 & menor que 0,001 \\
+Aprobación relativa al programa, en puntos porcentuales & Un docente & −1,2 & −4,0 a 1,6 & 0,282 \\
+Aprobación relativa al programa, en puntos porcentuales & Reparto por igual & −0,5 & −2,4 a 1,4 & menor que 0,001 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La nota absoluta disminuye 0,10 puntos, pero la nota relativa al programa prácticamente no cambia. Esta diferencia se explica en buena medida porque, después de iniciar el diplomado, los docentes tratados dictan una menor proporción de secciones en programas trimestrales, que asignan notas más altas. Dicha proporción disminuye 12 puntos porcentuales, con un intervalo de confianza de 93~\% entre −19 y −5 puntos, lo que por sí solo reduce el promedio de notas en cerca de 0,09 puntos.
+
+\subsection{Efecto según años desde el inicio}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figuras/F_efecto_por_anio.pdf}
+\caption{Efecto estimado sobre la nota por año desde el inicio, según regla de atribución}
+\label{fig:3}
+\end{figure}
+
+El Gráfico~\ref{fig:3} muestra el efecto estimado para cada año relativo al inicio del diplomado, con bandas de confianza simultáneas de 93~\%, que consideran en conjunto todos los años representados. Los puntos ubicados a la izquierda de la línea vertical corresponden a los años previos al inicio y permiten verificar el método, ya que en ausencia de diferencias previas deberían situarse en torno a cero, como efectivamente ocurre. En los años 0, 1 y 2 el efecto es cercano a cero con ambas reglas. En el año 3 el efecto es de −0,39 puntos con la regla de un docente y de −0,29 puntos con el reparto por igual, ambos significativos. Sin embargo, ese año solo incluye a la cohorte 2023, con 11 docentes en la regla de un docente, por lo que no constituye evidencia suficiente de un efecto que se manifieste con el tiempo. La regla de un docente no presenta estimación para el año −3 porque ninguna cohorte cuenta con información en ese año.
+
+\subsection{Pruebas de robustez}
+
+Los resultados se mantienen en especificaciones alternativas, y ninguna de ellas arroja un efecto significativo sobre la nota con alguna de las dos reglas (Tabla~\ref{tab:5}).
+
+\begin{table}[H]
+\centering
+\small
+\caption{Efecto estimado sobre la nota en especificaciones alternativas, en puntos}
+\label{tab:5}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}}X>{\raggedright\arraybackslash\hspace{0pt}}p{2.2cm}>{\raggedright\arraybackslash\hspace{0pt}}p{2.2cm}}
+\toprule
+\textbf{Especificación} & \textbf{Regla de un docente} & \textbf{Reparto por igual} \\
+\midrule
+Estimación principal, datos hasta 2026 & −0,10 & −0,10 \\
+Datos hasta 2025, sin el año incompleto & −0,05 & −0,09 \\
+Efecto medido desde el año siguiente al inicio & −0,16 & −0,13 \\
+Excluyendo la cohorte 2025 & −0,10 & −0,10 \\
+Controles emparejados por cohorte & 0,00 & 0,03 \\
+Comparación solo con docentes que postularon en años posteriores & −0,11 & 0,00 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El emparejamiento compara a cada docente tratado con hasta tres docentes que nunca iniciaron el diplomado y que, en el año previo al inicio, presentaban nota, aprobación, número de estudiantes y proporción de secciones en línea similares. Con este método el efecto es prácticamente nulo con ambas reglas. Con el reparto por igual, la cohorte 2024 presenta un efecto positivo de 0,23 puntos, con un intervalo de confianza entre 0,0003 y 0,46, que se encuentra en el límite de la significancia y no tiene equivalente en las demás cohortes.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figuras/F4_balance_emparejamiento.pdf}
+\caption{Diferencias estandarizadas en las características previas antes y después del emparejamiento, por cohorte}
+\label{fig:4}
+\end{figure}
+
+El Gráfico~\ref{fig:4} muestra, para cada cohorte, la diferencia estandarizada en valor absoluto entre docentes tratados y controles en las cuatro características utilizadas, antes y después del emparejamiento. Las líneas verticales marcan los umbrales habituales de 0,10 y 0,25. El emparejamiento reduce las diferencias en la mayoría de los casos, en especial en el número de estudiantes y en la proporción de secciones en línea. No obstante, persisten diferencias superiores a 0,25 en el número de estudiantes de la cohorte 2024 y en la aprobación previa de la cohorte 2026, y diferencias entre 0,10 y 0,25 en la nota y la aprobación previas de la cohorte 2025. Por ello, las estimaciones por cohorte obtenidas con este método deben interpretarse con cautela.
+
+\section{Prueba de trade-off entre alternativas metodológicas}\label{sec:6}
+
+La prueba de trade-off compara el procedimiento propuesto con métodos alternativos para estimar el mismo efecto. Los métodos alternativos entregan efectos de distinto signo, pero ninguno es significativo con la regla de un docente (Tabla~\ref{tab:6}). Dado que los intervalos de confianza de todos ellos incluyen el cero, el signo de una estimación aislada no permite afirmar que un método encuentre un efecto positivo y otro uno negativo. La pregunta pertinente es si dos métodos entregan resultados distintos entre sí, lo que se evalúa al final de esta sección.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Efecto estimado sobre la nota según método, en puntos}
+\label{tab:6}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}}X>{\raggedright\arraybackslash\hspace{0pt}}p{2.2cm}>{\raggedright\arraybackslash\hspace{0pt}}p{3.4cm}}
+\toprule
+\textbf{Método} & \textbf{Regla de un docente} & \textbf{Reparto por igual} \\
+\midrule
+Diferencia simple un año después del inicio (Angrist y Lavy, 2001) & −0,05 & −0,19, significativo \\
+Diferencias en diferencias un año después del inicio (Angrist y Lavy, 2001) & 0,09 & −0,02 \\
+Regresión con nota rezagada (Angrist y Lavy, 2001) & 0,05 & −0,07 \\
+Emparejamiento por cuartiles (Angrist y Lavy, 2001) & 0,09 & −0,07 \\
+Efectos fijos de docente y año (2WFE) & 0,06 & 0,04 \\
+2WFE con comparación desde el año previo al inicio & −0,01 & −0,02 \\
+Callaway y Sant’Anna, estimación principal & −0,10 & −0,10 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La diferencia simple con reparto por igual es negativa y significativa porque los docentes tratados ya tenían notas más bajas antes del inicio, y desaparece al descontar ese nivel previo.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figuras/F3_comparacion_angrist_lavy.pdf}
+\caption{Efecto del diplomado y del programa estudiado por Angrist y Lavy (2001), en desviaciones estándar, según estrategia de estimación}
+\label{fig:5}
+\end{figure}
+
+El Gráfico~\ref{fig:5} expresa en desviaciones estándar los efectos de las cuatro estrategias de Angrist y Lavy, medidos un año después del inicio y con la regla de un docente, junto con los efectos que esos autores reportaron para un programa de formación docente en escuelas públicas de Jerusalén, en lectura y matemáticas. Los efectos del diplomado se ubican entre −0,04 y 0,07 desviaciones estándar, con intervalos que incluyen el cero. En el estudio original, en cambio, las estrategias de diferencias en diferencias, regresión con rezago y emparejamiento por cuartiles alcanzan entre 0,25 y 0,62 desviaciones estándar. La comparación debe considerar que la muestra del diplomado en este ejercicio es de 22 docentes tratados y que el resultado medido es la nota asignada por el propio docente y no una prueba estandarizada.
+
+El estimador de efectos fijos de docente y año (2WFE) entrega un efecto positivo y el de Callaway y Sant’Anna uno negativo, pero los intervalos de confianza de ambos incluyen el cero. Para determinar si efectivamente difieren, se estimó la diferencia entre ellos mediante un bootstrap de 499 réplicas agrupado por docente (Tabla~\ref{tab:7}).
+
+\begin{table}[H]
+\centering
+\small
+\caption{Diferencias entre estimadores del efecto sobre la nota, con intervalos de confianza de 93~\%}
+\label{tab:7}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash\hspace{0pt}\hsize=1.139\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.930\hsize}X>{\raggedright\arraybackslash\hspace{0pt}\hsize=0.930\hsize}X}
+\toprule
+\textbf{Diferencia} & \textbf{Regla de un docente} & \textbf{Reparto por igual} \\
+\midrule
+2WFE menos Callaway y Sant’Anna & 0,17 (0,04 a 0,29), distintos & 0,15 (0,05 a 0,23), distintos \\
+2WFE desde el año previo menos Callaway y Sant’Anna & 0,09 (−0,01 a 0,21), no distintos & 0,09 (0,01 a 0,16), distintos \\
+2WFE menos 2WFE desde el año previo & 0,08 (−0,004 a 0,17), no distintos & 0,06 (−0,002 a 0,14), no distintos \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El 2WFE difiere significativamente del estimador principal por dos razones conocidas en la literatura. En primer lugar, utiliza como controles a docentes que iniciaron el diplomado en años anteriores, cuyo propio cambio contamina la comparación cuando el efecto varía en el tiempo (Goodman-Bacon, 2021). En segundo lugar, compara contra todos los años previos, incluido el año −2, en el que los tratados tenían una nota 0,17 puntos inferior a la de los controles, con un intervalo de confianza entre −0,31 y −0,03. Cuando el 2WFE se estima comparando solo desde el año previo al inicio, la diferencia con el estimador principal se reduce a la mitad y deja de ser significativa con la regla de un docente.
+
+Por último, con la regla de un docente el diseño tiene una potencia de 80~\% para detectar efectos de 0,21 puntos de nota, equivalentes a 0,15 desviaciones estándar, o de 4,1 puntos porcentuales de aprobación. Con el reparto por igual estos umbrales disminuyen a 0,19 puntos y 3,6 puntos porcentuales. Si la comparación se restringe a los docentes que postularon en años posteriores, el efecto mínimo detectable aumenta a entre 0,4 y 0,6 desviaciones estándar, un valor demasiado alto para un programa de este tipo. Por ello, el procedimiento utiliza como controles a todos los docentes que aún no inician la formación.
+
+\section{Prueba de sensibilidad con otra formación}\label{sec:7}
+
+% Sección a cargo de Josefina Pérez.
+
+\section{Conclusiones}\label{sec:8}
+
+Los datos disponibles permiten descartar que iniciar el diplomado aumente la nota de los cursos en 0,2 puntos o más, o la aprobación en 4 puntos porcentuales o más. No permiten, en cambio, afirmar que el diplomado carezca de efecto ni que su efecto sea negativo.
+
+Los docentes que inician el diplomado difieren de quienes no lo hacen. En los años previos presentan notas más bajas, de 5,19 frente a 5,24, atienden a más estudiantes por año, 106 frente a 84, y dictan una mayor proporción de secciones trimestrales. Además, como muestra el Gráfico~\ref{fig:2}, su nota venía en aumento antes del inicio. Por este motivo el procedimiento compara cambios y no niveles, aunque la diferencia previa obliga a interpretar los resultados con cautela.
+
+Una nota más baja después del diplomado no implica necesariamente que los estudiantes aprendan menos. Dado que el programa aborda la evaluación, es posible que los docentes adopten criterios de evaluación más exigentes y asignen notas más bajas aun cuando sus estudiantes aprendan lo mismo o más. Los datos no permiten confirmar esta hipótesis, ya que la disminución no es significativa y desaparece al medir la nota en relación con el programa, en gran parte porque los docentes tratados pasan a dictar menos secciones en programas trimestrales.
+
+Para distinguir entre aprendizaje y criterios de calificación se requiere un resultado que no dependa del docente. La encuesta de evaluación docente es la alternativa disponible más cercana, y una evaluación común entre secciones de una misma asignatura constituiría la opción más adecuada.
+
+Existen, además, otras limitaciones. El año 2026 contiene solo una parte de sus períodos académicos, los efectos a tres años dependen de una sola cohorte y el procedimiento mide el efecto de iniciar el diplomado, que combina a quienes lo completan y a quienes lo abandonan. Esta última distinción no puede realizarse porque no existe un registro de los abandonos.
+
+\section{Recomendaciones sobre el registro de datos}\label{sec:9}
+
+La medición de la trayectoria de 2027 será más precisa si la institución registra, desde su inicio, la participación de cada docente en cada formación y el docente responsable de la calificación en cada sección. Las recomendaciones que siguen se presentan ordenadas según su contribución a la calidad de la evaluación.
+
+En primer lugar, se recomienda mantener un registro por docente, formación y versión que incluya las fechas de postulación, inicio, abandono, reingreso y certificación, junto con el motivo del abandono cuando corresponda. Este registro permitiría medir tanto el efecto de iniciar una formación como el de completarla, y caracterizar a quienes la abandonan. En los datos actuales, la versión de 2023 no cuenta con registro de postulantes y su fecha de inicio debió reconstruirse, y no es posible saber qué docentes abandonaron el programa ni en qué momento lo hicieron.
+
+En segundo lugar, se recomienda registrar el docente responsable de la nota en cada sección con más de un docente, o bien la ponderación que corresponde a cada uno. Con esta información sería posible atribuir el resultado de las secciones compartidas sin descartarlas ni repartirlas por igual. Esta recomendación es relevante porque cerca de la mitad de las asignaciones de docentes corresponden a secciones compartidas y porque, como se expuso en la sección~\ref{sec:4}, las dos reglas de atribución arrojan resultados muy distintos en la prueba de tendencias previas.
+
+En tercer lugar, se recomienda vincular a cada sección un resultado que no dependa del docente. La alternativa más inmediata es la encuesta de evaluación docente, identificada por docente y NRC, y la más adecuada sería una evaluación común entre las secciones de una misma asignatura. Actualmente, la nota la asigna el mismo docente que cursa la formación, por lo que no permite distinguir entre cambios en el aprendizaje y cambios en los criterios de calificación.
+
+En cuarto lugar, se recomienda asignar un código estable a cada formación y versión, acompañado de sus fechas de inicio y término. En la actualidad, el catálogo de perfeccionamiento identifica las formaciones por su nombre y año, lo que hace que su identificación dependa de la forma en que se escribe cada nombre.
+
+En quinto lugar, se recomienda utilizar un mismo identificador anonimizado del docente en todas las bases, de modo que puedan vincularse sin pérdida de registros. En este trabajo fue necesario corregir RUT y verificar el cruce entre las bases de carga y de rendimiento.
+
+Finalmente, se recomienda que la base de rendimiento contenga un único registro por estudiante, sección y período, e indique el tipo de calificación utilizado en cada sección. Ello evitaría duplicados y permitiría identificar las secciones evaluadas en la escala de 1 a 7. En los datos analizados, la hoja de 2026 repite 33.974 registros de 2025, y las secciones con código SG no tienen docente asignado ni un tipo de calificación documentado.
+
+De estas recomendaciones, las dos primeras son las de mayor relevancia. Sin ellas, el procedimiento puede estimar el efecto de iniciar una formación, pero no el de completarla, y continúa dependiendo de una regla de atribución para las secciones compartidas.
+
+\section{Uso del procedimiento}\label{sec:10}
+
+El procedimiento se entrega como un conjunto de programas en R que se ejecuta con una sola instrucción y se configura mediante un archivo de texto, sin necesidad de modificar los programas. Con los mismos datos, reproduce exactamente las cifras presentadas en este informe. Esta sección describe su contenido, su preparación y ejecución, los resultados que produce y la forma de aplicarlo a otras formaciones y a años nuevos. El detalle técnico se encuentra en el manual incluido en la entrega, \path{docs/MANUAL.md}.
+
+\subsection{Contenido de la entrega}
+
+La carpeta \path{codigo} contiene el programa principal \path{main.R}, que ejecuta el análisis completo, y el archivo de configuración \path{config/config.yml}, que reúne todos los parámetros que pueden variar entre una ejecución y otra. Los módulos de análisis se encuentran en la carpeta \path{R}, organizados en cuatro subcarpetas. La primera, \path{01_preparacion}, contiene la importación y depuración de las bases, la construcción del panel de docente y año y la definición del tratamiento y de las cohortes. La segunda, \path{02_estimacion}, contiene la estimación de diferencias en diferencias con inicio escalonado y el emparejamiento por cohorte. La tercera, \path{03_diagnosticos}, reúne las pruebas de soporte, robustez, tendencias previas y resultados relativos. La cuarta, \path{04_replicacion_informe}, contiene la réplica de las estrategias de Angrist y Lavy (2001), el cálculo de poder estadístico, las comparaciones con el estimador 2WFE y los gráficos.
+
+La entrega incluye además la carpeta \path{datos}, donde la institución debe ubicar las bases originales y donde el procedimiento guarda las bases intermedias, la carpeta \path{salidas}, donde se escriben los resultados, la carpeta \path{validacion}, con datos simulados para comprobar el funcionamiento del código, y el programa \path{scripts/instalar_dependencias.R}, que instala los paquetes requeridos. Los módulos se ejecutan en una misma sesión de R y comparten información entre sí, por lo que no deben ejecutarse por separado, sino siempre a través de \path{main.R}.
+
+\subsection{Requisitos e instalación}
+
+El procedimiento requiere R en su versión 4.3 o superior. Las cifras de este informe se obtuvieron con R 4.3.3 y la versión 2.5.1 del paquete \path{did}. Antes de la primera ejecución debe correrse una vez el programa \path{scripts/instalar_dependencias.R}, que instala los paquetes necesarios, entre ellos \path{did}, \path{fixest}, \path{MatchIt} y los paquetes de lectura de archivos Excel. Los errores estándar se obtienen mediante bootstrap, por lo que pueden diferir levemente si se utiliza otra versión del paquete \path{did}. Diferencias de entre 5~\% y 10~\% son normales y no alteran las estimaciones puntuales.
+
+\subsection{Preparación de las bases}
+
+Las bases originales no forman parte de la entrega. La institución debe copiarlas en la carpeta \path{datos/originales} con los nombres indicados en la sección \path{archivos} del archivo de configuración. El procedimiento utiliza cuatro bases obligatorias. La base de rendimiento debe tener una hoja por año e incluir, entre otras, las columnas PERIODO, RUT, NRC, MATERIA, CURSO, NOTA y COD\_PROGRAMA. La base de carga docente debe incluir el período, el NRC, el RUT del docente, el estado del componente, si es calificable, la asignatura y el porcentaje de responsabilidad. La base de perfeccionamiento debe incluir el RUT, el nombre del curso, la trayectoria, el año y el mes de aprobación. La base de postulantes al diplomado debe incluir el RUT y la fecha de la versión a la que postuló cada docente. El manual detalla todas las columnas requeridas. Si falta alguna, el procedimiento se detiene e indica cuál es.
+
+\subsection{Configuración}
+
+El archivo \path{config/config.yml} agrupa los parámetros en secciones. La sección \path{archivos} indica los nombres de las bases y la sección \path{hojas} las hojas que deben leerse. La sección \path{ejecucion} define qué formaciones se evalúan, con qué reglas de atribución y qué módulos opcionales se ejecutan. La sección \path{analisis} fija el período de análisis, indica si el último año está incompleto, los períodos que se excluyen por ser anuales y el número mínimo de estudiantes por sección, que actualmente es 5. La sección \path{inferencia} define el nivel de significancia, fijado en 7~\%, y la sección \path{did} el número de réplicas del bootstrap y la semilla aleatoria, que garantiza que los resultados sean reproducibles. Por último, la sección \path{formaciones} describe cada formación que puede evaluarse, con el filtro que la identifica en la base de perfeccionamiento y la fuente de su fecha de inicio.
+
+\subsection{Ejecución}
+
+Una vez instaladas las dependencias y copiadas las bases, la ejecución sigue los pasos que se indican a continuación.
+
+\begin{enumerate}
+  \item Verificar en \path{config/config.yml} que los nombres de las bases y de sus hojas coincidan con los archivos copiados.
+  \item Seleccionar en la sección \path{ejecucion} las formaciones y las reglas de atribución que se desea evaluar.
+  \item Abrir una terminal en la carpeta \path{codigo} y ejecutar la instrucción \texttt{Rscript main.R}. Para utilizar otro archivo de configuración, su ruta se agrega al final de la instrucción.
+  \item Esperar a que el proceso termine. Con el diplomado y ambas reglas de atribución, la ejecución tarda varios minutos, principalmente por el bootstrap.
+  \item Revisar los resultados en la carpeta \path{salidas}.
+\end{enumerate}
+
+El procedimiento se ejecuta en dos etapas. En la primera prepara los datos comunes a todas las formaciones, es decir, importa y depura las bases y construye el panel de docente y año. En la segunda realiza una estimación completa para cada combinación de formación y regla de atribución seleccionada.
+
+\subsection{Resultados que produce}
+
+Los resultados comunes se guardan en la carpeta \path{salidas/comun}. Esta incluye las auditorías de importación y depuración, que registran cuántos registros se excluyeron y por qué motivo, una descripción anual del panel y un catálogo con todas las formaciones registradas en la base de perfeccionamiento y sus nombres normalizados.
+
+Los resultados de cada formación y regla se guardan en una subcarpeta propia, por ejemplo \path{salidas/diplomado/unico}. Los archivos llevan como prefijo el número del módulo que los genera. Los más relevantes para la interpretación son \path{13_resultados_absolutos_relativos.csv}, que contiene el efecto promedio sobre los cuatro resultados con ambas reglas, \path{12_eventos_bandas.csv}, con el efecto por año desde el inicio y sus bandas simultáneas, \path{12_prueba_pretrends.csv}, con las pruebas de tendencias previas, \path{11_tabla_comparativa_modelos.csv}, que reúne las estimaciones de todos los métodos para la prueba de trade-off, y \path{16_diferencia_estimadores.csv}, que evalúa si las diferencias entre métodos son estadísticamente significativas. La subcarpeta \path{figuras} contiene los gráficos en formato PNG y PDF.
+
+En los archivos de resultados, la aprobación se expresa como proporción, por lo que debe multiplicarse por 100 para obtener puntos porcentuales, y la nota se expresa en puntos de la escala de 1 a 7. Cada módulo genera además un archivo terminado en \path{_estado.csv} que indica si alguna estimación no pudo realizarse y el motivo.
+
+\subsection{Aplicación a otra formación}
+
+Para evaluar otra formación no es necesario modificar el código. El primer paso consiste en buscar en el catálogo de formaciones de \path{salidas/comun} los nombres con que aparece la formación, considerando que puede figurar con nombres distintos en años diferentes. Luego se agrega un bloque en la sección \path{formaciones} del archivo de configuración, siguiendo el ejemplo \path{taller_ejemplo} incluido en el archivo. En ese bloque se indican los nombres de la formación, la fuente de la fecha de inicio y las formaciones cuyos participantes deben excluirse del análisis. Finalmente, se agrega el nombre del bloque en la sección \path{ejecucion} y se ejecuta nuevamente el procedimiento.
+
+Cuando la formación no cuenta con una base de postulantes, la fecha de inicio corresponde a la primera aprobación registrada. En ese caso, quienes iniciaron la formación y no la aprobaron quedan en el grupo de control, por lo que el efecto estimado corresponde al de aprobar la formación. Este supuesto es razonable en talleres breves, en los que casi todos los participantes aprueban, pero no en formaciones extensas. Asimismo, si la formación evaluada también se cursa dentro del diplomado, se recomienda excluir a los participantes del diplomado para no atribuirle a la formación el efecto de este. También debe considerarse que una cohorte que inicia en el último año de datos no tiene años posteriores y casi no aporta a la estimación, y que los docentes del grupo de control pueden haber cursado otras formaciones.
+
+\subsection{Incorporación de un año nuevo}
+
+Para incorporar datos de un año nuevo deben copiarse las bases actualizadas en \path{datos/originales} y actualizar sus nombres en la configuración. Luego se modifica el año final del análisis, se indica si ese año está completo y se actualiza el año de corte utilizado en las pruebas de robustez, que normalmente corresponde al año anterior al final. La base de rendimiento debe contener una hoja por cada año del período. Si existe una versión nueva del diplomado sin registro de postulantes, debe agregarse su fecha de inicio en la configuración. El módulo de equivalencias de asignaturas está diseñado para la modernización curricular de 2026, por lo que ante un nuevo cambio curricular debe adaptarse o desactivarse en la sección \path{ejecucion}.
+
+\subsection{Validación del código}
+
+La carpeta \path{validacion} contiene cuatro bases simuladas con la misma estructura que las bases reales, el programa que las genera y una configuración para procesarlas. Su propósito es comprobar que el código funciona correctamente después de cualquier modificación, sin utilizar datos reales. La validación se ejecuta con la instrucción \texttt{Rscript main.R validacion/config\_validacion.yml}.
+
+En los datos simulados, el diplomado tiene un efecto conocido de 0,25 puntos a partir del año siguiente al inicio. Con la regla de un docente, el procedimiento estima un efecto de 0,196 puntos, con un intervalo de confianza entre 0,082 y 0,310, valor coherente con el efecto simulado considerando que el año de inicio tiene una exposición parcial. Con el reparto por igual, el efecto estimado es de 0,160 puntos. Las demás formaciones simuladas se asignan al azar y no tienen efecto, y sus estimaciones se sitúan entre −0,14 y 0,09 puntos, todas dentro de su intervalo de confianza. Si después de una modificación estos valores cambian más allá de diferencias mínimas, la modificación alteró el método.
+
+\subsection{Problemas frecuentes y resguardo de la información}
+
+Si el procedimiento indica que falta una base de entrada, debe verificarse que el archivo se encuentre en \path{datos/originales} con el nombre exacto indicado en la configuración, incluidas las tildes. Si indica que una base carece de columnas, debe revisarse el nombre de la columna faltante en el archivo Excel. Si el filtro de una formación no encuentra registros, los nombres indicados en la configuración no coinciden con los del catálogo de formaciones. Los avisos del paquete \path{did} sobre cohortes con pocas observaciones son esperables en cohortes pequeñas o del último año y no constituyen errores.
+
+Las salidas contienen únicamente resultados agregados, sin identificadores de docentes ni de secciones, por lo que pueden compartirse dentro de la institución sin exponer datos personales. Las bases intermedias de la carpeta \path{datos/procesados} contienen identificadores anonimizados y son de uso interno. Las bases originales permanecen bajo la custodia de la unidad.
+
+\section*{Referencias}
+\addcontentsline{toc}{section}{Referencias}
+
+\begingroup\setlength{\parindent}{0pt}\setlength{\leftskip}{1.5em}\setlength{\parskip}{0.6em}
+
+\hspace*{-1.5em}Angrist, J. D. y Lavy, V. (2001). Does teacher training affect pupil learning? Evidence from matched comparisons in Jerusalem public schools. \textit{Journal of Labor Economics}, 19(2), 343–369.
+
+\hspace*{-1.5em}Callaway, B. y Sant’Anna, P. H. C. (2021). Difference-in-differences with multiple time periods. \textit{Journal of Econometrics}, 225(2), 200–230.
+
+\hspace*{-1.5em}Goodman-Bacon, A. (2021). Difference-in-differences with variation in treatment timing. \textit{Journal of Econometrics}, 225(2), 254–277.
+
+\hspace*{-1.5em}Wieringa, R. J. (2014). \textit{Design science methodology for information systems and software engineering}. Springer.
+
+\endgroup

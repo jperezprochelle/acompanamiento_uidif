@@ -1,0 +1,135 @@
+# ==============================================================================
+# CONFIGURACIÓN DE VALIDACIÓN: corre el análisis con los datos SIMULADOS de validacion/datos/.
+# Sirve para comprobar que el código funciona después de modificarlo (el diplomado simulado
+# tiene un efecto verdadero de 0,25 puntos de nota; el taller simulado no tiene efecto).
+# Uso: Rscript main.R validacion/config_validacion.yml
+#
+# Configuración del análisis. Todo lo que cambia entre corridas se ajusta aquí,
+# sin tocar los scripts de R/. Ver docs/MANUAL.md para el detalle de cada clave.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Bases de datos de la UVM (se copian en datos/originales/ con estos nombres)
+# ------------------------------------------------------------------------------
+archivos:
+  carga: "validacion/datos/Carga Docente 2021-2026 1.xlsx"
+  rendimiento: "validacion/datos/Base Rendimiento 2021-2026 1.xlsx"
+  perfeccionamiento: "validacion/datos/Perfeccionamiento pedagogico docente consolidado 2026 2.xlsx"
+  # Opcionales: si el archivo no existe, el módulo que lo usa se omite.
+  info_docente: "validacion/datos/no_incluido.xlsx"
+  equivalencias: "validacion/datos/no_incluido.xlsx"
+
+# Carpetas donde se escriben los resultados (salidas agregadas) y las bases intermedias.
+carpetas:
+  salidas: "validacion/salidas"
+  procesados: "validacion/procesados"
+
+# Hojas de los Excel. Las hojas de rendimiento son una por año (anio_inicio a anio_fin).
+hojas:
+  carga: "PA_2021-2026"
+  perfeccionamiento: "Perfeccionamiento"
+
+# ------------------------------------------------------------------------------
+# Qué se corre: una o más formaciones (definidas abajo) y una o ambas reglas.
+# Cada combinación deja sus resultados en salidas/<formacion>/<regla>/.
+# ------------------------------------------------------------------------------
+ejecucion:
+  formaciones: ["diplomado", "taller_ejemplo"]
+  # unico: solo secciones con un docente. todos: secciones compartidas repartidas
+  # por igual entre sus docentes (1/n° de docentes).
+  reglas: ["unico", "todos"]
+  # Módulos opcionales
+  equivalencias: true              # módulo 14 (requiere archivos$equivalencias)
+  replicacion_angrist_lavy: true   # módulo 15 (réplica de Angrist y Lavy, poder, figuras)
+  complementos: true               # módulo 16 (emparejamiento apilado, 2WFE, descriptivos)
+
+# ------------------------------------------------------------------------------
+# Período y depuración
+# ------------------------------------------------------------------------------
+analisis:
+  anio_inicio: 2021
+  anio_fin: 2026
+  # TRUE si el último año todavía no termina (se advierte en los resultados que dependen de él)
+  ultimo_anio_parcial: true
+  solo_calificables: true
+  solo_activos: true
+  minimo_estudiantes_seccion: 5
+  # Códigos de período de la carga sin datos de rendimiento (anuales, posgrado)
+  periodos_excluidos: ["30", "35", "90"]
+  # Si un período aparece en la hoja de otro año (por ejemplo, 202520 en la hoja 2026),
+  # se conserva solo la copia de la hoja de su propio año (indicación de la institución, 19 nov 2026).
+  preferir_hoja_del_anio: true
+  # FALSE: no se guardan en datos/procesados/ las bases intermedias con identificadores
+  generar_exportaciones_detalle: true
+
+# ------------------------------------------------------------------------------
+# Estimación
+# ------------------------------------------------------------------------------
+inferencia:
+  alpha: 0.07            # nivel de significancia pedido por la institución (IC de 93 %)
+did:
+  bootstrap_iter: 999
+  semilla: 20261119
+  # Corte de robustez: se repiten las estimaciones con el panel hasta este año
+  anio_corte_robustez: 2025
+  # Réplicas del bootstrap por docente para la diferencia entre Callaway y Sant'Anna y el 2WFE
+  # (módulo 16). 0 = no se calcula. Con las bases reales toma unos minutos.
+  bootstrap_diferencia: 499
+# Figura de trayectorias (16): años desde el inicio que se muestran. Los nunca iniciados de la
+# comparación deben tener datos en todos los años calendario de esa ventana.
+trayectorias:
+  eventos: [-3, 3]
+emparejamiento:
+  ratio: 3               # controles por tratado (vecino más cercano, Mahalanobis, sin reemplazo)
+  semilla: 20261121
+
+# ------------------------------------------------------------------------------
+# Formaciones. Para evaluar otra formación se agrega un bloque y se nombra en
+# ejecucion$formaciones.
+#
+#   filtro: columna de la hoja Perfeccionamiento (trayectoria o nombre_curso) y los
+#           valores que identifican la formación. Se comparan en mayúsculas y sin
+#           tildes. Si la formación cambió de nombre entre años, se listan todos.
+#   fuente_inicio:
+#     postulantes: el tratamiento empieza con la primera postulación a una versión que
+#                  efectivamente comenzó (requiere una base de postulantes).
+#     aprobacion:  el tratamiento empieza el año de la primera aprobación registrada en
+#                  perfeccionamiento. Solo hay aprobados: quien inició y no aprobó queda
+#                  como control. Usar solo en formaciones cortas.
+#   excluir_participantes_de: otras formaciones cuyos participantes se sacan del análisis,
+#                  ni como tratados ni como controles (por ejemplo, el diplomado al evaluar
+#                  un taller que también se cursa dentro de él).
+#   cohortes_pretrends: cohortes con prueba de tendencias previas por separado (13).
+#                  Vacío: todas las cohortes con al menos dos años previos.
+#   cohorte_sensibilidad: cohorte que se excluye como sensibilidad (12). Vacío: no se hace.
+# ------------------------------------------------------------------------------
+formaciones:
+  diplomado:
+    nombre: "Diplomado en Docencia para la Educación Superior"
+    filtro:
+      columna: trayectoria
+      valores: ["PROFESIONALIZANTE"]
+    fuente_inicio: postulantes
+    postulantes:
+      archivo: "validacion/datos/Postulantes Diplomado.xlsx"
+      # Versiones que no están en la base de postulantes: sus certificados reciben la fecha
+      # de inicio de la versión. Nunca reemplaza una fecha de la base de postulantes.
+      versiones_sin_postulacion:
+        - anio_certificado: 2023
+          fecha_inicio: "2023-05-22"
+          fecha_fin: "2023-11-25"
+          fuente: "Camila Lazo, reunión del 23 nov 2026"
+    excluir_participantes_de: []
+    cohortes_pretrends: [2023, 2024]
+    cohorte_sensibilidad: 2025
+
+  # Taller simulado sin efecto verdadero: la estimación debería ser cercana a cero.
+  taller_ejemplo:
+    nombre: "Taller simulado de evaluación"
+    filtro:
+      columna: nombre_curso
+      valores: ["TALLER SIMULADO DE EVALUACION"]
+    fuente_inicio: aprobacion
+    excluir_participantes_de: ["diplomado"]
+    cohortes_pretrends: []
+    cohorte_sensibilidad: null

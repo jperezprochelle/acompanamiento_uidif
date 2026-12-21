@@ -1,0 +1,5 @@
+escenario,resultado,estadistico_wald,p_wald_pre,alpha,rechaza_pre,celdas_pre_estimables,celdas_pre_faltantes,interpretacion
+todas_cohortes,nota,35.983410646571976,8e-5,0.07,TRUE,10,0,Se rechaza la hipotesis conjunta de ATT pre = 0
+sin_cohorte_2025,nota,26.768900725534998,3.7e-4,0.07,TRUE,7,0,Se rechaza la hipotesis conjunta de ATT pre = 0
+todas_cohortes,aprobacion,30.189621443803503,8e-4,0.07,TRUE,10,0,Se rechaza la hipotesis conjunta de ATT pre = 0
+sin_cohorte_2025,aprobacion,14.577678643431963,0.04181,0.07,TRUE,7,0,Se rechaza la hipotesis conjunta de ATT pre = 0
