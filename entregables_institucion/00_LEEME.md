@@ -35,7 +35,7 @@ Las rutas siguientes se interpretan **desde la carpeta raíz de la entrega**. Si
 | `codigo/config/config.yml` | Configuración portátil para ejecutar desde `codigo/` | Verificar rutas antes de correr. |
 | `codigo/docs/MANUAL.md` | Manual técnico: parámetros, módulos, salidas, actualización y fallas | Consulta principal para operadores. |
 | `codigo/validacion/` | Generador y bases **simuladas** para pruebas técnicas | Nunca confundir con los datos institucionales. |
-| `corrida_mac/salidas/` | Salidas de la corrida institucional desde el Mac, con carpetas por formación y regla | Candidata a corrida de referencia; verificar contra la última versión del informe. |
+| `corrida_mac/salidas/` | Salidas de la corrida institucional desde el Mac, con carpetas por formación y regla |
 | `corrida_mac/procesados/` | Datos intermedios de la corrida, algunos con identificadores seudonimizados | **Acceso restringido**; no distribuir como salidas públicas. |
 | `config_corrida_mac.yml` | Configuración utilizada para la corrida institucional en Mac | Usa rutas externas específicas: puede requerir adaptación. |
 | `resultados_verificacion_17dic/` | Corrida anterior de verificación y su documentación | Respaldo histórico, no mezclar con la corrida definitiva. |
