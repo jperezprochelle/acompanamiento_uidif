@@ -29,7 +29,7 @@ hojas:
 # Cada combinación deja sus resultados en salidas/<formacion>/<regla>/.
 # ------------------------------------------------------------------------------
 ejecucion:
-  formaciones: ["diplomado"]
+  formaciones: ["diplomado", "taller_ejemplo"]
   # unico: solo secciones con un docente. todos: secciones compartidas repartidas
   # por igual entre sus docentes (1/n° de docentes).
   reglas: ["unico", "todos"]
@@ -55,7 +55,7 @@ analisis:
   # se conserva solo la copia de la hoja de su propio año (indicación de la institución, 19 nov 2026).
   preferir_hoja_del_anio: true
   # FALSE: no se guardan en datos/procesados/ las bases intermedias con identificadores
-  generar_exportaciones_detalle: true
+  generar_exportaciones_detalle: false
 
 # ------------------------------------------------------------------------------
 # Estimación
@@ -124,7 +124,7 @@ formaciones:
     nombre: "Taller de Gamificación"
     filtro:
       columna: nombre_curso
-      valores: ["TALLER GAMIFICACION"]
+      valores: ["TALLER GAMIFICACION", "GAMIFICACION"]
     fuente_inicio: aprobacion
     excluir_participantes_de: ["diplomado"]
     cohortes_pretrends: []

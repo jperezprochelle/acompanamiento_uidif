@@ -2,6 +2,10 @@
 
 Este manual explica cómo está organizado el código, qué decisiones toma, cómo se configura y cómo se aplica a otra formación o a datos de un año nuevo. El resumen de uso está en el [`README.md`](../README.md).
 
+# Primera ejecución:
+
+Se recomienda realizar inicialmente una ejecución con la configuración entregada para el diplomado, utilizando las bases institucionales originales. Antes de comenzar, verificar los nombres de los archivos, las hojas de Excel, los años disponibles y las carpetas de salida. Una vez finalizada la ejecución, revisar las auditorías de importación, los conteos de docentes tratados y los archivos de estimación antes de interpretar los resultados. Para evaluar otra formación o incorporar un año adicional, crear una copia del archivo de configuración utilizado y conservarla junto con las salidas generadas. De esta manera, cada análisis puede asociarse a una versión específica de los datos, parámetros y código.
+
 ## 1. Estructura de la carpeta
 
 | Ruta | Contenido |
