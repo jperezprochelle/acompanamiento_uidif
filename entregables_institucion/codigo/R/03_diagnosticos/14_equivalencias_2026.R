@@ -1,11 +1,11 @@
 # 14_equivalencias_2026.R — Tabla de equivalencias de la modernización curricular 2026.
-# Ricardo la envió el 23 nov. Ningún resultado de 06 a 13 la necesita: la nota relativa
+# Ningún resultado de 06 a 13 la necesita: la nota relativa
 # se calcula por programa y período, no por asignatura. Este módulo solo:
 #  (1) audita su cobertura frente a la carga docente de 2026, y
 #  (2) actualiza con 2026 el dato de continuidad: si los docentes que iniciaron el
 #      diplomado siguen dictando, desde el inicio, asignaturas que ya dictaban antes
 #      (sección 10.5 del documento de referencia), con y sin traducir los códigos 2026.
-# CRITICA_2026 = 1 marca asignaturas críticas (Gabriela, 24 nov): solo se cuenta, no se usa.
+# CRITICA_2026 = 1 marca asignaturas críticas: solo se cuenta, no se usa.
 # Salidas agregadas, sin identificadores.
 message("14: equivalencias 2026 y continuidad de asignaturas")
 stopifnot(exists("panel_analisis"), exists("tratamiento_docente"), exists("c"), exists("cfg"))

@@ -4,7 +4,7 @@ Este informe presenta la evaluación del efecto de iniciar el Diplomado en Docen
 
 Los resultados no muestran un efecto estadísticamente distinguible de cero. En la estimación principal, iniciar el diplomado se asocia a una variación de −0,10 puntos en la nota promedio, con un intervalo de confianza de 93~\% entre −0,25 y 0,04, y de −2,1 puntos porcentuales en la tasa de aprobación, con un intervalo entre −5,0 y 0,7. Las estimaciones son prácticamente iguales cuando las secciones compartidas por varios docentes se reparten por igual entre ellos, criterio propuesto por la institución. Cuando la nota se mide en relación con el promedio del programa y período del estudiante, el efecto estimado es de +0,02 puntos.
 
-La ausencia de significancia no equivale a demostrar que el diplomado carece de efecto. El diseño permite descartar mejoras de 0,2 puntos de nota o de 4 puntos porcentuales de aprobación, pero no efectos de menor magnitud.
+La ausencia de significancia no equivale a demostrar que el diplomado carece de efecto. Bajo los supuestos de identificación y del procedimiento de inferencia, los intervalos de confianza permiten descartar efectos positivos de magnitudes iguales o superiores a 0,2 puntos de nota y 4 puntos porcentuales de aprobación. Sin embargo, no permiten demostrar que el efecto sea nulo ni descartar efectos de menor magnitud.
 
 La interpretación de estos resultados presenta tres limitaciones principales. En primer lugar, la nota la asigna el mismo docente que participa en el diplomado, y como el programa aborda la evaluación, la nota no permite distinguir entre cambios en el aprendizaje y cambios en los criterios de calificación. En segundo lugar, con el reparto por igual los docentes tratados ya evolucionaban de forma distinta a los controles antes de iniciar, lo que resta credibilidad a esa regla. En tercer lugar, la prueba de sensibilidad con otra formación de la trayectoria aún no se ha realizado.
 
@@ -37,6 +37,8 @@ P7. Ajuste y rediseño & Corrección de las debilidades identificadas en las pru
 \end{table}
 
 Con este trabajo, el artefacto alcanza el nivel de madurez N3, correspondiente a un artefacto piloteado. Alcanzar el nivel N4, propio de un artefacto validado, requiere evidencia en más de un contexto, que es precisamente lo que aportará la prueba de sensibilidad.
+
+La evaluación externa del procedimiento contempla dos componentes complementarios: una prueba de compromiso entre reglas de atribución docente, aplicada al diplomado, y una prueba de sensibilidad mediante su aplicación a una formación de metodologías activas acordada con la institución. Esta segunda aplicación permite examinar la transferibilidad técnica del procedimiento, pero requiere distinguir explícitamente la fecha de inicio de la fecha de aprobación cuando los registros disponibles no contienen ambas.
 
 \section{Datos y definiciones}\label{sec:3}
 
@@ -156,7 +158,7 @@ La nota absoluta disminuye 0,10 puntos, pero la nota relativa al programa práct
 \label{fig:3}
 \end{figure}
 
-El Gráfico~\ref{fig:3} muestra el efecto estimado para cada año relativo al inicio del diplomado, con bandas de confianza simultáneas de 93~\%, que consideran en conjunto todos los años representados. Los puntos ubicados a la izquierda de la línea vertical corresponden a los años previos al inicio y permiten verificar el método, ya que en ausencia de diferencias previas deberían situarse en torno a cero, como efectivamente ocurre. En los años 0, 1 y 2 el efecto es cercano a cero con ambas reglas. En el año 3 el efecto es de −0,39 puntos con la regla de un docente y de −0,29 puntos con el reparto por igual, ambos significativos. Sin embargo, ese año solo incluye a la cohorte 2023, con 11 docentes en la regla de un docente, por lo que no constituye evidencia suficiente de un efecto que se manifieste con el tiempo. La regla de un docente no presenta estimación para el año −3 porque ninguna cohorte cuenta con información en ese año.
+El Gráfico~\ref{fig:3} muestra el efecto estimado para cada año relativo al inicio del diplomado, con bandas de confianza simultáneas de 93~\%, que consideran en conjunto todos los años representados. Los puntos ubicados a la izquierda de la línea vertical corresponden a los años previos al inicio y permiten verificar el método. Los efectos previos permiten examinar si tratados y controles presentaban trayectorias similares antes del diplomado. Con la regla de un docente, la prueba conjunta de tendencias previas para la nota no rechaza la hipótesis nula al 7~\%, aunque el resultado es cercano al umbral de significancia. Con la regla de reparto por igual, en cambio, las pruebas detectan diferencias previas, lo que debilita la interpretación causal de los efectos posteriores En los años 0, 1 y 2 el efecto es cercano a cero con ambas reglas. En el año 3 el efecto es de −0,39 puntos con la regla de un docente y de −0,29 puntos con el reparto por igual, ambos significativos. Sin embargo, ese año solo incluye a la cohorte 2023, con 11 docentes en la regla de un docente, por lo que no constituye evidencia suficiente de un efecto que se manifieste con el tiempo. La regla de un docente no presenta estimación para el año −3 porque ninguna cohorte cuenta con información en ese año.
 
 \subsection{Pruebas de robustez}
 
@@ -249,13 +251,54 @@ El 2WFE difiere significativamente del estimador principal por dos razones conoc
 
 Por último, con la regla de un docente el diseño tiene una potencia de 80~\% para detectar efectos de 0,21 puntos de nota, equivalentes a 0,15 desviaciones estándar, o de 4,1 puntos porcentuales de aprobación. Con el reparto por igual estos umbrales disminuyen a 0,19 puntos y 3,6 puntos porcentuales. Si la comparación se restringe a los docentes que postularon en años posteriores, el efecto mínimo detectable aumenta a entre 0,4 y 0,6 desviaciones estándar, un valor demasiado alto para un programa de este tipo. Por ello, el procedimiento utiliza como controles a todos los docentes que aún no inician la formación.
 
+
 \section{Prueba de sensibilidad con otra formación}\label{sec:7}
 
-% Sección a cargo de Josefina Pérez.
+\subsection{Selección y construcción del tratamiento}
+
+Con el propósito de evaluar la transferibilidad del procedimiento a otra formación docente, se aplicó el flujo de estimación al Taller de Gamificación, perteneciente a los cursos de metodologías activas considerados junto con la contraparte institucional. A diferencia del diplomado, para este taller el registro disponible identifica aprobaciones y no necesariamente el inicio efectivo ni la asistencia. Por ello, el tratamiento se define como el año de la primera aprobación registrada y los resultados no identifican directamente el efecto de participar en el taller. Esta definición también puede dejar como controles a docentes que asistieron pero no aprobaron. Se excluyeron del análisis los docentes identificados como participantes del diplomado, según la configuración de la corrida.
+
+La ejecución analizada utilizó los registros académicos de 2021 a 2026, con 2026 incompleto, nivel de significancia de 7\%, 999 iteraciones de bootstrap y las dos reglas de atribución docente: secciones con un único docente (\texttt{unico}) y reparto igualitario entre todos los docentes asignados a una sección (\texttt{todos}). El filtro empleado fue \texttt{TALLER GAMIFICACION} y \texttt{GAMIFICACION}. Este filtro se modifica en el archivo codigo/config/config.yml, donde, para estudiar esto mismo par otra trayectoria, simplemente debe modificarse el filtro aplicado. 
+
+\subsection{Factibilidad y resultados}
+
+En la corrida realizada con los datos disponibles hasta la fecha, la especificación principal de Callaway y Sant'Anna incluyó 47 docentes tratados y 1.289 docentes que nunca iniciaron, con 3.505 observaciones docente-año bajo la regla \texttt{unico}. La regla \texttt{todos} incluyó 59 tratados, 2.621 docentes que nunca iniciaron y 6.695 observaciones. Los docentes tratados ingresan en cohortes de primera aprobación entre 2023 y 2026; para la cohorte 2026 solo puede observarse exposición durante el año de aprobación, y este año está incompleto.
+
+\begin{table}[htbp]
+\centering
+\caption{Taller de Gamificación: ATT promedio desde el año de primera aprobación}
+\label{tab:gamificacion_att}
+\begin{tabular}{lrrrr}
+\hline
+Resultado & \multicolumn{2}{c}{Docente único} & \multicolumn{2}{c}{Todos los docentes} \\
+ & ATT & EE & ATT & EE \\
+\hline
+Nota bruta (puntos) & $-0{,}271^{*}$ & $0{,}098$ & $-0{,}168^{*}$ & $0{,}058$ \\
+Aprobación bruta (pp) & $-3{,}05$ & $2{,}20$ & $-2{,}28^{*}$ & $1{,}17$ \\
+Nota relativa (puntos) & $-0{,}009$ & $0{,}069$ & $0{,}051$ & $0{,}048$ \\
+Aprobación relativa (pp) & $-0{,}06$ & $1{,}89$ & $-0{,}50$ & $1{,}12$ \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+\emph{Nota:} $^{*}$ intervalo de confianza puntual del 93\% que excluye cero. La aprobación se expresa en puntos porcentuales; en los CSV originales se registra como proporción. Los efectos son asociaciones condicionadas al diseño y no estimaciones causales validadas, porque las pruebas de tendencias previas rechazan su hipótesis nula. Fuente: corrida de \texttt{taller\_ejemplo} con los módulos 06 y 13, ambas reglas.
+\end{minipage}
+\end{table}
+
+Las notas brutas presentan estimaciones negativas estadísticamente distintas de cero en ambas reglas, mientras que las estimaciones de nota relativa no son significativas. La aprobación bruta solo muestra una estimación significativa en la regla \texttt{todos}. Este contraste sugiere que la composición de los cursos y sus criterios de calificación pueden ser relevantes, pero por sí solo no permite establecer un mecanismo causal.
+
+\subsection{Diagnósticos e interpretación}
+
+La prueba conjunta de Wald para los efectos previos rechaza la hipótesis de efectos pretratamiento nulos sobre la nota bruta en ambas reglas (valores $p$ reportados como $0{,}00000$ por redondeo). Para aprobación bruta, los valores son $p=0{,}01897$ con docente único y $p=0{,}00035$ con reparto igualitario, ambos inferiores al umbral del 7\%. Por ello, no es defendible atribuir causalmente las diferencias posteriores a la aprobación del taller. Tampoco debe suponerse que una prueba de pretrends favorable probaría el supuesto contrafactual.
+
+Como verificación adicional, el emparejamiento por cohorte con DiD apilado y la regla de docente único arroja una estimación de nota de $0{,}034$ puntos (EE $0{,}059$), no significativa. Este método utiliza otra muestra y ponderaciones, por lo que no identifica exactamente el mismo parámetro que la especificación escalonada.
+
+En síntesis, la aplicación al Taller de Gamificación demuestra la viabilidad técnica de reutilizar el procedimiento con una segunda formación, pero también evidencia la importancia de disponer de fechas de inscripción, asistencia y aprobación diferenciadas, de verificar equivalencias de denominaciones y de auditar las tendencias previas. Los resultados de esta prueba deben presentarse como una evaluación de transferibilidad y como diagnóstico de la calidad del diseño, no como evidencia de que la formación reduce el rendimiento estudiantil.
+
 
 \section{Conclusiones}\label{sec:8}
 
-Los datos disponibles permiten descartar que iniciar el diplomado aumente la nota de los cursos en 0,2 puntos o más, o la aprobación en 4 puntos porcentuales o más. No permiten, en cambio, afirmar que el diplomado carezca de efecto ni que su efecto sea negativo.
+Los intervalos estimados, bajo los supuestos del modelo, son incompatibles con mejoras de 0,2 puntos o más en la nota y de 4 puntos porcentuales o más en la aprobación. Esto no demuestra ausencia de efectos y tampoco elimina las amenazas a la identificación causal, particularmente las diferencias en las tendencias previas.
 
 Los docentes que inician el diplomado difieren de quienes no lo hacen. En los años previos presentan notas más bajas, de 5,19 frente a 5,24, atienden a más estudiantes por año, 106 frente a 84, y dictan una mayor proporción de secciones trimestrales. Además, como muestra el Gráfico~\ref{fig:2}, su nota venía en aumento antes del inicio. Por este motivo el procedimiento compara cambios y no niveles, aunque la diferencia previa obliga a interpretar los resultados con cautela.
 
@@ -264,6 +307,8 @@ Una nota más baja después del diplomado no implica necesariamente que los estu
 Para distinguir entre aprendizaje y criterios de calificación se requiere un resultado que no dependa del docente. La encuesta de evaluación docente es la alternativa disponible más cercana, y una evaluación común entre secciones de una misma asignatura constituiría la opción más adecuada.
 
 Existen, además, otras limitaciones. El año 2026 contiene solo una parte de sus períodos académicos, los efectos a tres años dependen de una sola cohorte y el procedimiento mide el efecto de iniciar el diplomado, que combina a quienes lo completan y a quienes lo abandonan. Esta última distinción no puede realizarse porque no existe un registro de los abandonos.
+
+Finalmente, la aplicación del procedimiento al Taller de Gamificación permitió comprobar su funcionamiento con una segunda formación, de características diferentes al diplomado. Aunque se obtuvieron estimaciones estadísticamente significativas sobre las notas brutas, las pruebas de tendencias previas evidenciaron diferencias entre tratados y controles, lo que impide atribuir causalmente esos cambios a la formación. Esta aplicación demuestra tanto la transferibilidad técnica del procedimiento como la importancia de verificar sus supuestos de identificación en cada nuevo contexto.
 
 \section{Recomendaciones sobre el registro de datos}\label{sec:9}
 
@@ -279,7 +324,11 @@ En cuarto lugar, se recomienda asignar un código estable a cada formación y ve
 
 En quinto lugar, se recomienda utilizar un mismo identificador anonimizado del docente en todas las bases, de modo que puedan vincularse sin pérdida de registros. En este trabajo fue necesario corregir RUT y verificar el cruce entre las bases de carga y de rendimiento.
 
-Finalmente, se recomienda que la base de rendimiento contenga un único registro por estudiante, sección y período, e indique el tipo de calificación utilizado en cada sección. Ello evitaría duplicados y permitiría identificar las secciones evaluadas en la escala de 1 a 7. En los datos analizados, la hoja de 2026 repite 33.974 registros de 2025, y las secciones con código SG no tienen docente asignado ni un tipo de calificación documentado.
+En sexto lugar, se recomienda que la base de rendimiento contenga un único registro por estudiante, sección y período, e indique el tipo de calificación utilizado en cada sección. Ello evitaría duplicados y permitiría identificar las secciones evaluadas en la escala de 1 a 7. En los datos analizados, la hoja de 2026 repite 33.974 registros de 2025, y las secciones con código SG no tienen docente asignado ni un tipo de calificación documentado.
+
+En séptimo lugar, para los talleres y cursos de corta duración, se recomienda registrar separadamente la inscripción, la asistencia efectiva, la entrega de actividades evaluadas y la aprobación o certificación. La base consolidada de aprobaciones no permite identificar a quienes participaron y recibieron la formación, pero no cumplieron los requisitos de certificación. Esta limitación puede generar errores en la clasificación del tratamiento, al considerar como no participantes a docentes que sí estuvieron expuestos a la intervención. Disponer de estos registros permitiría distinguir el efecto de participar en una formación del efecto de completarla y construir grupos de comparación más adecuados.
+
+Finalmente, para asegurar la continuidad del procedimiento, se recomienda designar a una persona o unidad responsable de actualizar las bases, ejecutar el código, revisar las auditorías y conservar el archivo de configuración utilizado en cada corrida. Esto facilitaría incorporar las cohortes posteriores a 2026 y permitiría distinguir cambios en los resultados de modificaciones en las fuentes de datos o en los criterios de procesamiento
 
 De estas recomendaciones, las dos primeras son las de mayor relevancia. Sin ellas, el procedimiento puede estimar el efecto de iniciar una formación, pero no el de completarla, y continúa dependiendo de una regla de atribución para las secciones compartidas.
 

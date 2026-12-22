@@ -29,7 +29,7 @@ Las rutas siguientes se interpretan **desde la carpeta raíz de la entrega**. Si
 | Ruta | Contenido / finalidad | Observación |
 |---|---|---|
 | `00_LEEME.md` | Esta guía de entrega, alcance y operación | Documento de acceso inicial. |
-| `Informe Diplomado UVM overleaf/` | Proyecto fuente editable del informe (`main.tex`, `secciones/`, `figuras/`) | El PDF final se genera en Overleaf y se adjunta al cerrar su versión. |
+| `Informe Diplomado UVM overleaf/` | Proyecto fuente editable del informe (`main.tex`, `secciones/`, `figuras/`) |
 | `codigo/` | Código R, configuraciones, manual, datos de entrada y validación | Carpeta desde la que se ejecuta `main.R`. |
 | `codigo/main.R` | Orquestador del pipeline | Ejecuta las fases en el orden requerido. |
 | `codigo/config/config.yml` | Configuración portátil para ejecutar desde `codigo/` | Verificar rutas antes de correr. |
